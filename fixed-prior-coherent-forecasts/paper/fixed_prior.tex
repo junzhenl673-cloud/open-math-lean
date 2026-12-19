@@ -1,0 +1,159 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,graphicx}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\E}{\mathbb E}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\RR}{\mathbb R}
+\title{Sharp disagreement probabilities for coherent forecasts\texorpdfstring{\\}{ }with a fixed prior}
+\author{junzhenl673-cloud \and Dot (AI research assistant)}
+\date{}
+\begin{document}
+\maketitle
+\vspace{-2.3em}
+\begin{abstract}
+Two forecasters report conditional probabilities of the same event using different information. For a fixed event probability $p$ and a threshold $t\in[1/2,1)$, we determine the largest probability that their reports differ by at least $t$. For $t>1/2$ the answer, as a function of $\min(p,1-p)$, has a curved part, a possible straight segment, and a plateau. At $t=1/2$ it is $2\min(p,1-p)$. The proof matches finite, explicitly calibrated examples to measurable upper certificates on arbitrary probability spaces. This gives the fixed-prior optimization asked for in Burdzy and Pitman's Problem~5.3. The accompanying Lean~4 proof establishes attainment as well as the bound.
+\end{abstract}
+
+\section{The optimal value}
+Let $A$ be an event, let $p=\Prb(A)$, and let $\mathcal G,\mathcal H$ be sub-$\sigma$-fields of the same probability space. Set
+\[
+ X=\Prb(A\mid\mathcal G),\qquad Y=\Prb(A\mid\mathcal H).
+\]
+The joint distribution of $(X,Y)$ is called \emph{coherent}. Write $V_t(p)$ for the supremum of $\Prb(|X-Y|\ge t)$ over all such models with the given $p$. No independence is assumed. Burdzy and Pitman~\cite[Problem~5.3]{bp} asked for $V_{1-\delta}(p)$ for $0<\delta\le1/2$ outside the interval already covered by mixing reflected examples. This is different from optimizing over $p$ as well~\cite{bpal}, and from requiring independent forecasts~\cite{cp}. Prior-dependent bounds for other functions of the forecasts have been studied through duality~\cite{k}.
+
+\begin{theorem}\label{main}
+Put $q=\min(p,1-p)$. At $t=1/2$, $V_t(p)=2q$. If $1/2<t<1$, define
+\[
+ d=1-t,\quad M=\frac{2d}{1+d},\quad b=\min(M,1-M),\quad
+ u=d-\sqrt{\max\{(2-3t)/2,0\}}.
+\]
+For $0\le l\le d$, set
+\[
+ P(l)=\frac{2l(t+l)}{t+2l},\qquad D(l)=\frac{2l}{t+2l},
+ \qquad F(q)=\frac{t+q-\sqrt{t^2+q^2}}{t}.
+\]
+Writing $a=P(u)$ and $s=t/(t^2+2tu+2u^2)$, one has $0\le a\le b\le 1/2$ and
+\begin{equation}\label{answer}
+ V_t(p)=\begin{cases}
+ F(q), & 0\le q\le a,\\[2pt]
+ D(u)+s(q-a),& a<q<b,\\[2pt]
+ M,& b\le q\le 1/2 .
+ \end{cases}
+\end{equation}
+If $a=b$, the middle interval is empty and the adjacent formulas agree at $a$. Every displayed value is attained by a finite law.
+\end{theorem}
+
+In particular for $t\ge 2/3$ the middle segment is absent. For $1/2<t<2/3$, the change from a curved to a straight boundary comes from mixing an example with a \emph{reflected} one. Figure~\ref{fig} shows how individual three-pair families can lie strictly below their optimal mixtures.
+\begin{figure}[ht]
+ \centering\includegraphics[width=.88\linewidth]{fixed-prior-envelope.pdf}
+ \caption{Threshold $t=0.6$. The dashed and dotted curves are two feasible families; the solid graph is the top boundary after allowing mixtures.}\label{fig}
+\end{figure}
+
+\section{A family of lower examples}
+Fix $0\le l\le d$ and put $h=t+l$, $w=D(l)=2l/(l+h)$. Take the three report pairs
+\[
+ (l,h),\quad (h,l),\quad (l,l)
+ \qquad\text{with masses}\qquad w/2,\quad w/2,\quad 1-w .
+\]
+At each off-diagonal pair give $A$ conditional probability $h$; on the diagonal let $A$ be false. This is an ordinary event on at most five elementary outcomes after splitting each off-diagonal pair. Given either report $h$, the conditional probability of $A$ is $h$ whenever that report has positive mass. Given a report $l$, its conditional probability is
+\[
+ \frac{hw/2}{1-w/2}=l .
+\]
+Thus both reports are conditional probabilities with respect to their own generated $\sigma$-fields. The prior is $wh=P(l)$ and the disagreement probability is $w=D(l)$. At $l=d$, $h=1$ and $P(d)=D(d)=M$, recovering the endpoint example used in~\cite{bp}.
+
+Complementing the event and replacing both reports $x$ by $1-x$ gives $(1-P(l),D(l))$ as a second attainable pair of coordinates (prior, disagreement). The collection of attainable coordinates is convex: put two models in disjoint components and reveal the component label to both forecasters. These facts supply all lower examples that will be needed.
+
+\section{A certificate valid on arbitrary spaces}
+For an affine function $B(x)=\alpha+\beta x$, consider the conditions
+\begin{equation}\label{major}
+  B(P(l))\ge D(l),\qquad B(1-P(l))\ge D(l)
+  \qquad(0\le l\le d).
+\end{equation}
+The key observation is that certain affine majorants of the two constructed curves also bound \emph{all} coherent forecasts.
+\begin{lemma}\label{dual}
+If $t>1/2$, $\alpha,\beta\ge0$, $\alpha+\beta\le2$, and~\eqref{major} holds, then $V_t(p)\le B(p)$ for every $p$.
+\end{lemma}
+\begin{proof}
+To each report value associate two costs, $u_0$ when $A$ is false and $u_1$ when $A$ is true. At a high report $y\in[t,1]$ put
+\[
+ (u_0(y),u_1(y))=
+ \begin{cases}
+ \displaystyle\left(1,\frac{B(y)/2-(1-y)}{y}\right),
+    & B(y)\ge2(1-y),\\[6pt]
+ \displaystyle\left(\frac{B(y)}{2(1-y)},0\right), &B(y)<2(1-y).
+ \end{cases}
+\]
+At $y=1$ the first branch applies. Both costs are in $[0,1]$ since $0\le B(y)\le2$. They are nondecreasing on the high interval: before switching $B(y)/(1-y)$ is nondecreasing, and afterwards
+$u_1(y)=1+\beta/2-(1-\alpha/2)/y$ is nondecreasing. The branches agree at the switch; $B(y)-2(1-y)$ is nondecreasing.
+
+For $x\in[0,d]$ put $u_i(x)=1-u_i(x+t)$. In the open gap $(d,t)$ set both equal to zero. These Borel functions are well-defined since $d<t$. Whenever $x,y\in[0,1]$ and $y-x\ge t$, the first endpoint is low, the second high, and $u_i(x)+u_i(y)=1-u_i(x+t)+u_i(y)\ge1$ for both $i$. Elsewhere both costs remain nonnegative.
+
+The cost budget at a report $x$ is
+\begin{equation}\label{budget}
+ (1-x)u_0(x)+xu_1(x)\le B(x)/2.
+\end{equation}
+It holds with equality at high reports and is immediate in the gap. For a low report $x$, let $y=x+t$. In the first branch at $y$,~\eqref{budget} is equivalent to
+$yB(x)+xB(y)\ge2x$. Its left side is $(x+y)B(P(x))$, so the first inequality in~\eqref{major} suffices. In the second branch,~\eqref{budget} is equivalent to
+\[
+ (1-y)B(x)+(1-x)B(y)\ge 2(1-y).
+\]
+Put $l'=1-y=d-x$, $h'=1-x=l'+t$. The left side is $(l'+h')B(1-P(l'))$, so the second inequality in~\eqref{major} suffices.
+
+Finally let $Z=\ind_A$. For $W=X,Y$ and any bounded Borel test $g$,
+$\E[Zg(W)]=\E[Wg(W)]$ by conditional expectation. Writing the disagreement indicator below the sum of the corresponding two outcome-dependent costs, then taking expectations, gives
+\[
+ \Prb(|X-Y|\ge t)\le
+ \sum_{W=X,Y}\E[(1-W)u_0(W)+Wu_1(W)]
+ \le \tfrac12\E[B(X)+B(Y)]=B(p).
+\]
+This uses neither finite support nor independence.
+\end{proof}
+
+\section{Choosing the supporting lines}
+For $0\le z\le d$ let
+\[
+ K_z=t^2+2tz+2z^2,\qquad
+ B_z(x)=\frac{2z^2+tx}{K_z}.
+\]
+Its intercept and slope are nonnegative and their sum is at most $2$: after clearing $K_z$ the latter condition is $t(2t-1)+4tz+2z^2\ge0$. Direct calculation gives
+\begin{align}
+ (t+2l)K_z\,[B_z(P(l))-D(l)]&=2t(l-z)^2,\label{square}\\
+ (2-t)K_z\,[B_z(1-M)-M]&=2t\left[(z-d)^2-\frac{2-3t}{2}\right].\label{mirror}
+\end{align}
+Both $P$ and $D$ are increasing on $[0,d]$. For instance
+$P'(l)=2(t^2+2tl+2l^2)/(t+2l)^2>0$.
+Thus the worst reflected majorization constraint is at $l=d$. If $z\le u$,~\eqref{mirror} is nonnegative, and~\eqref{square} proves the direct constraints with equality at $l=z$. The cutoff is indeed nonnegative: $d^2-(2-3t)/2=t(t-1/2)\ge0$.
+
+We can now match the lower and upper values:
+\begin{itemize}
+\item For $q\in[0,a]$, take the unique $z\in[0,u]$ with $P(z)=q$. Solving gives $z=(q-t+\sqrt{t^2+q^2})/2$ and $D(z)=F(q)$. The model at $z$ attains the upper bound $B_z(q)$ by~\eqref{square}.
+\item If $t\ge2/3$ then $u=d$, $a=M=b$, so there is no intermediate segment. If $t<2/3$ then $M>1/2$, $b=1-M$ and~\eqref{mirror} gives $B_u(b)=M$. As $B_u(a)=D(u)\le M$ and $B_u$ has positive slope, $a\le b$. Mixtures of the lower model at $u$ and the reflected model at $d$ attain $B_u(q)$ on $[a,b]$. Lemma~\ref{dual} gives the matching upper bound.
+\item The constant $B=M$ satisfies~\eqref{major} by monotonicity of $D$. The models at $d$ and its reflection have priors $M$ and $1-M$ and both attain $M$, so their mixtures give the whole plateau between these priors.
+\end{itemize}
+Reflection covers $p>1/2$. This proves~\eqref{answer}.
+
+\section{The threshold exactly equal to one half}
+The low and high intervals now meet, so the preceding cost assignment is not used. Instead choose
+\[
+ u_0(x)=\ind_{[1/2,1]}(x),\qquad
+ u_1(x)=\ind_{[0,1/2)\,\cup\,\{1\}}(x).
+\]
+Every pair in $[0,1]$ at distance at least $1/2$ hits both indicated sets. In particular, if both reports are at least $1/2$, the only separated pair is $\{1/2,1\}$. Moreover $(1-x)u_0(x)+xu_1(x)\le x$. The same calibration argument gives $V_{1/2}(p)\le 2p$, and reflection improves this to $2q$. For a fair Bernoulli event choose $X=\ind_A$ and $Y=1/2$: disagreement at this threshold is certain. Mixing with the constant-zero model attains $2p$ for $p\le1/2$; reflecting proves the rest. This proves Theorem~\ref{main}.
+
+\paragraph{Formal verification and provenance.}
+The accompanying Lean~4.29.0 sources pin mathlib at tag \texttt{v4.29.0}. The theorem \texttt{FixedPrior.problem53} asserts \texttt{IsGreatest} with the original two conditional expectations and the weak inequality in the disagreement event. Its dependencies are \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. No unproved lemmas or numerical oracle are assumed. The project was initiated and its research direction set by junzhenl673-cloud. Dot, an AI research assistant, and collaborating AI subagents developed the proof, manuscript, and formalization; the proof was independently rebuilt and checked with the Lean kernel. The formal check certifies the mathematical statement, not bibliographic priority or peer review.
+
+\begin{thebibliography}{9}
+\bibitem{bp} K. Burdzy and J. Pitman. Bounds on the probability of radically different opinions. \emph{Electronic Communications in Probability} \textbf{25} (2020), no.~14, 1--12. \href{https://doi.org/10.1214/20-ECP296}{doi:10.1214/20-ECP296}.
+\bibitem{bpal} K. Burdzy and S. Pal. Contradictory predictions. \href{https://arxiv.org/abs/1912.00126}{arXiv:1912.00126} (2019).
+\bibitem{cp} S. Cichomski and F. Petrov. A combinatorial proof of the Burdzy--Pitman conjecture. \href{https://arxiv.org/abs/2204.07219}{arXiv:2204.07219} (2022).
+\bibitem{k} E. Kravchenko. Coherent distributions: Hilbert space approach and duality. \href{https://arxiv.org/abs/2405.04375}{arXiv:2405.04375} (2024).
+\end{thebibliography}
+\end{document}

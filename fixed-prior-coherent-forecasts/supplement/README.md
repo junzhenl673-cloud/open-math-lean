@@ -1,0 +1,1 @@
+Optional additional certificate. In a copy of the Lean project, place ExactFormula.lean next to Problem53.lean. After `lake build`, run `lake env lean -DwarningAsError=true ExactFormula.lean`. The theorem `FixedPrior.problem53_explicit` transfers `FixedPrior.problem53` from the exact parametric first branch to the square-root formula and tangent expression printed in the PDF.

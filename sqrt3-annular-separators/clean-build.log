@@ -1,0 +1,694 @@
+Cold proof verification: all 128 distinct project module sources strictly compiled and checked by ordinary leanchecker.
+Stage 1 started with no project objects. Stage 2 extends the same cold directory with the final seven formerly absent source files.
+All stage sources match the frozen distribution byte for byte.
+Toolchain: Lean 4.29.0, mathlib 8a178386ffc0f5fef0b77738bb5449d50efeea95.
+
+=== Cold foundation (121 sources) ===
+Source-only project modules: 121
+Lean (version 4.29.0, x86_64-unknown-linux-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+lean -j1 -DwarningAsError=true -o GridBoundaryChain.olean GridBoundaryChain.lean && leanchecker GridBoundaryChain && echo 'strict and kernel PASS GridBoundaryChain'
+'GridSeparator.east_cancellation' depends on axioms: [propext, Quot.sound]
+'GridSeparator.north_cancellation' depends on axioms: [propext, Quot.sound]
+'GridSeparator.vertex_balance' depends on axioms: [propext, Quot.sound]
+'GridSeparator.negative_ray_total_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridBoundaryChain
+lean -j1 -DwarningAsError=true -o SeparatorGrid.olean SeparatorGrid.lean && leanchecker SeparatorGrid && echo 'strict and kernel PASS SeparatorGrid'
+'GridSeparator.origin_square_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.shared_boundary_near_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.selected_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS SeparatorGrid
+lean -j1 -DwarningAsError=true -o StarArithmetic.olean StarArithmetic.lean && leanchecker StarArithmetic && echo 'strict and kernel PASS StarArithmetic'
+'StarAnnulus.common_center_chords' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.short_long_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.star_count_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarArithmetic
+lean -j1 -DwarningAsError=true -o StarGenericPL.olean StarGenericPL.lean && leanchecker StarGenericPL && echo 'strict and kernel PASS StarGenericPL'
+'StarAnnulus.GenericPL.translate_barycentric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.GenericPL.avoid_certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarGenericPL
+lean -j1 -DwarningAsError=true -o StarPLCell.olean StarPLCell.lean && leanchecker StarPLCell && echo 'strict and kernel PASS StarPLCell'
+'StarAnnulus.PLCell.kernel_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLCell.normal_ne_zero_of_restrict_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLCell.actual_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCell
+lean -j1 -DwarningAsError=true -o StarStrip.olean StarStrip.lean && leanchecker StarStrip && echo 'strict and kernel PASS StarStrip'
+'StarAnnulus.Strip.chord_eq_iff_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Strip.pairMap_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Strip.reference_mid_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarStrip
+lean -j1 -DwarningAsError=true -o StarPLParity.olean StarPLParity.lean && leanchecker StarPLParity && echo 'strict and kernel PASS StarPLParity'
+'StarAnnulus.PLParity.affine_crosses_once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.seam_level_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.affine_height_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.opposite_seam_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.sum_opposite_seam_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.grid_twisted_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLParity
+lean -j1 -DwarningAsError=true -o StarPLOrientLoops.olean StarPLOrientLoops.lean && leanchecker StarPLOrientLoops && echo 'strict and kernel PASS StarPLOrientLoops'
+'StarAnnulus.Cycles.Darts.reverse_not_same_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Cycles.Darts.walk_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Cycles.Darts.walk_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLOrientLoops
+lean -j1 -DwarningAsError=true -o GridFiniteBoundary.olean GridFiniteBoundary.lean && leanchecker GridFiniteBoundary && echo 'strict and kernel PASS GridFiniteBoundary'
+'GridSeparator.finiteBoundary_balanced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.finiteBoundary_ray_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridFiniteBoundary
+lean -j1 -DwarningAsError=true -o StarPLReferenceStability.olean StarPLReferenceStability.lean && leanchecker StarPLReferenceStability && echo 'strict and kernel PASS StarPLReferenceStability'
+'StarAnnulus.ReferenceStability.local_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceStability.exact_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceStability
+lean -j1 -DwarningAsError=true -o StarEdges.olean StarEdges.lean && leanchecker StarEdges && echo 'strict and kernel PASS StarEdges'
+'StarAnnulus.equal_length_of_pairing_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarEdges
+lean -j1 -DwarningAsError=true -o GridEdgeGeometry.olean GridEdgeGeometry.lean && leanchecker GridEdgeGeometry && echo 'strict and kernel PASS GridEdgeGeometry'
+'GridSeparator.edge_near_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.edge_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridEdgeGeometry
+lean -j1 -DwarningAsError=true -o StarLimit.olean StarLimit.lean && leanchecker StarLimit && echo 'strict and kernel PASS StarLimit'
+'StarAnnulus.preserve_witness_under_uniform_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.witness_side_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarLimit
+lean -j1 -DwarningAsError=true -o StarPLShared.olean StarPLShared.lean && leanchecker StarPLShared && echo 'strict and kernel PASS StarPLShared'
+'StarAnnulus.PLShared.PairPatch.free_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLShared.PairPatch.agreement_of_shared_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLShared.PairPatch.eval_linearPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLShared.PairPatch.eval_targetPoly' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLShared
+lean -j1 -DwarningAsError=true -o StarPLVertexSeam.olean StarPLVertexSeam.lean && leanchecker StarPLVertexSeam && echo 'strict and kernel PASS StarPLVertexSeam'
+'StarAnnulus.PLParity.VertexSeam.edge_slab_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLParity.VertexSeam.closed_vertex_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLVertexSeam
+lean -j1 -DwarningAsError=true -o StarPLGraph.olean StarPLGraph.lean && leanchecker StarPLGraph && echo 'strict and kernel PASS StarPLGraph'
+'StarAnnulus.PLGraph.endpoint_handshake' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.Scene.incidenceEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.Scene.time_parity_of_local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLGraph
+lean -j1 -DwarningAsError=true -o StarTwoWeights.olean StarTwoWeights.lean && leanchecker StarTwoWeights && echo 'strict and kernel PASS StarTwoWeights'
+'StarAnnulus.two_weight_star_contradiction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.equal_length_of_two_weight_pairing_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarTwoWeights
+lean -j1 -DwarningAsError=true -o FiniteOddCycle.olean FiniteOddCycle.lean && leanchecker FiniteOddCycle && echo 'strict and kernel PASS FiniteOddCycle'
+'GridSeparator.odd_cycle_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.finiteBoundary_oddWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS FiniteOddCycle
+lean -j1 -DwarningAsError=true -o StarPLReferenceGlue.olean StarPLReferenceGlue.lean && leanchecker StarPLReferenceGlue && echo 'strict and kernel PASS StarPLReferenceGlue'
+'StarAnnulus.ReferenceGlue.closed_finite_lipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceGlue.lower_from_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceGlue.compact_no_zero_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceGlue.robust_exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceGlue.count_in_ball_from_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceGlue
+lean -j1 -DwarningAsError=true -o StarReferenceCount.olean StarReferenceCount.lean && leanchecker StarReferenceCount && echo 'strict and kernel PASS StarReferenceCount'
+'StarAnnulus.Reference.crossingEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Reference.cosCrossEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Reference.reference_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Reference.geometric_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarReferenceCount
+lean -j1 -DwarningAsError=true -o GridAngleLift.olean GridAngleLift.lean && leanchecker GridAngleLift && echo 'strict and kernel PASS GridAngleLift'
+'GridSeparator.appendPhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.edgePhase' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridAngleLift
+lean -j1 -DwarningAsError=true -o StarPLRank.olean StarPLRank.lean && leanchecker StarPLRank && echo 'strict and kernel PASS StarPLRank'
+'StarAnnulus.PLRank.independence_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLRank.PairPatch.rank_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLRank.simultaneously' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLRank
+lean -j1 -DwarningAsError=true -o StarPLProbe.olean StarPLProbe.lean && leanchecker StarPLProbe && echo 'strict and kernel PASS StarPLProbe'
+'StarAnnulus.PLGraph.Scene.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.Geometry.local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.Geometry.time_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLProbe
+lean -j1 -DwarningAsError=true -o StarPLSignedKuhn.olean StarPLSignedKuhn.lean && leanchecker StarPLSignedKuhn && echo 'strict and kernel PASS StarPLSignedKuhn'
+'StarAnnulus.SignedKuhn.fold_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.seam_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.same_cube_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.coface_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSignedKuhn
+lean -j1 -DwarningAsError=true -o GridOddLoop.olean GridOddLoop.lean && leanchecker GridOddLoop && echo 'strict and kernel PASS GridOddLoop'
+'GridSeparator.oddLoop_near_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridOddLoop
+lean -j1 -DwarningAsError=true -o StarPLReferenceJets.olean StarPLReferenceJets.lean && leanchecker StarPLReferenceJets && echo 'strict and kernel PASS StarPLReferenceJets'
+'StarAnnulus.ReferenceEnd.ids_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.exact_root_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.slope_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.system_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceJets
+lean -j1 -DwarningAsError=true -o StarPLFace.olean StarPLFace.lean && leanchecker StarPLFace && echo 'strict and kernel PASS StarPLFace'
+'StarAnnulus.PLFace.Mesh.choose_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLFace.Mesh.no_two_tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLFace.Mesh.scene' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLFace
+lean -j1 -DwarningAsError=true -o StarPLBox.olean StarPLBox.lean && leanchecker StarPLBox && echo 'strict and kernel PASS StarPLBox'
+'StarAnnulus.PLGraph.BoxGeometry.local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.BoxGeometry.node_of_cut_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.BoxGeometry.twisted_time_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLBox
+lean -j1 -DwarningAsError=true -o StarPLRankAny.olean StarPLRankAny.lean && leanchecker StarPLRankAny && echo 'strict and kernel PASS StarPLRankAny'
+'StarAnnulus.PLRankAny.choose_joint_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLRankAny.RankProblem.rank_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLRankAny
+lean -j1 -DwarningAsError=true -o StarPLReferenceSamples.olean StarPLReferenceSamples.lean && leanchecker StarPLReferenceSamples && echo 'strict and kernel PASS StarPLReferenceSamples'
+'StarAnnulus.ReferenceSamples.signed_weights_reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceSamples.affine_reproduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceSamples.sample_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceSamples.perturbation_slope' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceSamples
+lean -j1 -DwarningAsError=true -o SeparatorRectangleLimit.olean SeparatorRectangleLimit.lean && leanchecker SeparatorRectangleLimit && echo 'strict and kernel PASS SeparatorRectangleLimit'
+'GridSeparator.compact_corner_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_compact_separator_of_strict_odd_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS SeparatorRectangleLimit
+lean -j1 -DwarningAsError=true -o StarPLTerminalTriple.olean StarPLTerminalTriple.lean && leanchecker StarPLTerminalTriple && echo 'strict and kernel PASS StarPLTerminalTriple'
+'StarAnnulus.PLStar.StarTest.free_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.StarTest.no_solution_below_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.StarTest.unique_in_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTerminalTriple
+lean -j1 -DwarningAsError=true -o StarPLPhysical.olean StarPLPhysical.lean && leanchecker StarPLPhysical && echo 'strict and kernel PASS StarPLPhysical'
+'StarAnnulus.PLGraph.Scene.one_outer_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.StripChart.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.StripChart.no_corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.StripChart.time_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLPhysical
+lean -j1 -DwarningAsError=true -o StarPLReferencePhysicalCount.olean StarPLReferencePhysicalCount.lean && leanchecker StarPLReferencePhysicalCount && echo 'strict and kernel PASS StarPLReferencePhysicalCount'
+'StarAnnulus.ReferenceEnd.periodic_true_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.periodic_global_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_periodic_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferencePhysicalCount
+lean -j1 -DwarningAsError=true -o GridCircleAdapter.olean GridCircleAdapter.lean && leanchecker GridCircleAdapter && echo 'strict and kernel PASS GridCircleAdapter'
+'GridSeparator.OddLoop.circleLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_separator_of_circle_odd_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridCircleAdapter
+lean -j1 -DwarningAsError=true -o StarPLLiftedFaces.olean StarPLLiftedFaces.lean && leanchecker StarPLLiftedFaces && echo 'strict and kernel PASS StarPLLiftedFaces'
+'StarAnnulus.PLStar.StarTest.face_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.StarTest.avoid_lifted_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLLiftedFaces
+lean -j1 -DwarningAsError=true -o StarPLGauge.olean StarPLGauge.lean && leanchecker StarPLGauge && echo 'strict and kernel PASS StarPLGauge'
+'StarAnnulus.PLShared.PairPatch.GaugeTrace.zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLFace.Mesh.parity_of_shared_seams' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLGauge
+lean -j1 -DwarningAsError=true -o StarPLCrossSlice.olean StarPLCrossSlice.lean && leanchecker StarPLCrossSlice && echo 'strict and kernel PASS StarPLCrossSlice'
+'StarAnnulus.CrossCell.ScalarAffine.one_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CrossCell.ScalarAffine.actual_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCrossSlice
+lean -j1 -DwarningAsError=true -o GridNormalizedAnnulus.olean GridNormalizedAnnulus.lean && leanchecker GridNormalizedAnnulus && echo 'strict and kernel PASS GridNormalizedAnnulus'
+'GridSeparator.BandWitness.rescaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_separator_of_normalized_odd_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridNormalizedAnnulus
+lean -j1 -DwarningAsError=true -o StarPLReferenceReplacement.olean StarPLReferenceReplacement.lean && leanchecker StarPLReferenceReplacement && echo 'strict and kernel PASS StarPLReferenceReplacement'
+'StarAnnulus.ReferenceEnd.phase_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.root_away_from_twisted_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.mid_cut_ne_native_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.replace_on_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.taylor_vertex_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.affine_on_active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.active_time_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.raw_near_lattice_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceReplacement
+lean -j1 -DwarningAsError=true -o StarPLActual.olean StarPLActual.lean && leanchecker StarPLActual && echo 'strict and kernel PASS StarPLActual'
+'StarAnnulus.SignedKuhn.actualPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.coface_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.seam_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SignedKuhn.barycentric_nonnegative' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLActual
+lean -j1 -DwarningAsError=true -o GridCircleHomotopy.olean GridCircleHomotopy.lean && leanchecker GridCircleHomotopy && echo 'strict and kernel PASS GridCircleHomotopy'
+'GridSeparator.CircleOddLift.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.CircleOddLift.deform_in_annulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridCircleHomotopy
+lean -j1 -DwarningAsError=true -o StarPLCrossCount.olean StarPLCrossCount.lean && leanchecker StarPLCrossCount && echo 'strict and kernel PASS StarPLCrossCount'
+'StarAnnulus.CrossCell.ScalarAffine.local_cross_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCrossCount
+lean -j1 -DwarningAsError=true -o GridWindingSeparates.olean GridWindingSeparates.lean && leanchecker GridWindingSeparates && echo 'strict and kernel PASS GridWindingSeparates'
+'GridSeparator.nonzero_index_separates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_every_nonzero_winding_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridWindingSeparates
+lean -j1 -DwarningAsError=true -o StarPLReferenceGridSlope.olean StarPLReferenceGridSlope.lean && leanchecker StarPLReferenceGridSlope && echo 'strict and kernel PASS StarPLReferenceGridSlope'
+'StarAnnulus.ReferenceEnd.aCoord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.bCoord_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.pairOffsetLipschitz' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceGridSlope
+lean -j1 -DwarningAsError=true -o StarPLCrossStable.olean StarPLCrossStable.lean && leanchecker StarPLCrossStable && echo 'strict and kernel PASS StarPLCrossStable'
+'StarAnnulus.CrossCell.ScalarAffine.shift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CrossCell.all_shift_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCrossStable
+lean -j1 -DwarningAsError=true -o StarPLLocalAtlas.olean StarPLLocalAtlas.lean && leanchecker StarPLLocalAtlas && echo 'strict and kernel PASS StarPLLocalAtlas'
+'StarAnnulus.PLAtlas.Atlas.choose_generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.Atlas.scene' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.PhaseAtlas.agreement_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.unique_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.LocalLift.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.Atlas.branch_glues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.Atlas.narrow_of_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.Atlas.small_generic_stitched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.Atlas.realized_time_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLLocalAtlas
+lean -j1 -DwarningAsError=true -o StarPLReferenceTaper.olean StarPLReferenceTaper.lean && leanchecker StarPLReferenceTaper && echo 'strict and kernel PASS StarPLReferenceTaper'
+'StarAnnulus.ReferenceTaper.cap_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceTaper.correction_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceTaper.residual_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceTaper.correctionFamily_value_lip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceTaper.simultaneous_affine_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceTaper
+lean -j1 -DwarningAsError=true -o StarPLCrossWall.olean StarPLCrossWall.lean && leanchecker StarPLCrossWall && echo 'strict and kernel PASS StarPLCrossWall'
+'StarAnnulus.CrossCell.wall_sum_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCrossWall
+lean -j1 -DwarningAsError=true -o StarPLSideFibers.olean StarPLSideFibers.lean && leanchecker StarPLSideFibers && echo 'strict and kernel PASS StarPLSideFibers'
+'StarAnnulus.SideFibers.LevelFiber.card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SideFibers.u_closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SideFibers.v_closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSideFibers
+lean -j1 -DwarningAsError=true -o StarPLSyncGrid.olean StarPLSyncGrid.lean && leanchecker StarPLSyncGrid && echo 'strict and kernel PASS StarPLSyncGrid'
+'StarAnnulus.SyncGrid.orderedIndices_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.deriv₄_surj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.within' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.normal_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.strict_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.relative_submesh_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncGrid
+lean -j1 -DwarningAsError=true -o StarPLSyncProject.olean StarPLSyncProject.lean && leanchecker StarPLSyncProject && echo 'strict and kernel PASS StarPLSyncProject'
+'StarAnnulus.SyncGrid.Aorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.Border' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.Acoface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.Bcoface' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncProject
+lean -j1 -DwarningAsError=true -o StarPLSyncBounds.olean StarPLSyncBounds.lean && leanchecker StarPLSyncBounds && echo 'strict and kernel PASS StarPLSyncBounds'
+'StarAnnulus.SyncGrid.Achart_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.Bchart_member' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.source_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncBounds
+lean -j1 -DwarningAsError=true -o StarPLSyncSeam.olean StarPLSyncSeam.lean && leanchecker StarPLSyncSeam && echo 'strict and kernel PASS StarPLSyncSeam'
+'StarAnnulus.SyncGrid.flip_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.seam_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.seam_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncSeam
+lean -j1 -DwarningAsError=true -o StarPLSyncSupport.olean StarPLSyncSupport.lean && leanchecker StarPLSyncSupport && echo 'strict and kernel PASS StarPLSyncSupport'
+'StarAnnulus.SyncGrid.disjoint_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.weights_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncSupport
+lean -j1 -DwarningAsError=true -o StarPLCutGap.olean StarPLCutGap.lean && leanchecker StarPLCutGap && echo 'strict and kernel PASS StarPLCutGap'
+'StarAnnulus.CutGap.residual_ne_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.compact_uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.compact_stable_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCutGap
+lean -j1 -DwarningAsError=true -o StarPLSyncAtlas.olean StarPLSyncAtlas.lean && leanchecker StarPLSyncAtlas && echo 'strict and kernel PASS StarPLSyncAtlas'
+'StarAnnulus.SyncGrid.Samples.coface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.Samples.generic' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncAtlas
+lean -j1 -DwarningAsError=true -o StarPLActualCut.olean StarPLActualCut.lean && leanchecker StarPLActualCut && echo 'strict and kernel PASS StarPLActualCut'
+'StarAnnulus.CutGap.strip_diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.midB_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.actual_robust_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.actual_transverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLActualCut
+lean -j1 -DwarningAsError=true -o StarPLSamplingValues.olean StarPLSamplingValues.lean && leanchecker StarPLSamplingValues && echo 'strict and kernel PASS StarPLSamplingValues'
+'StarAnnulus.Sampling.uniform_short_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.direction_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingValues
+lean -j1 -DwarningAsError=true -o StarPLTieMargin.olean StarPLTieMargin.lean && leanchecker StarPLTieMargin && echo 'strict and kernel PASS StarPLTieMargin'
+'StarAnnulus.CutGap.zero_tie_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.CutGap.no_exact_ties_compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTieMargin
+lean -j1 -DwarningAsError=true -o StarPLSyncParity.olean StarPLSyncParity.lean && leanchecker StarPLSyncParity && echo 'strict and kernel PASS StarPLSyncParity'
+'StarAnnulus.SyncGrid.Samples.synchronized_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSyncParity
+lean -j1 -DwarningAsError=true -o StarPLEndArms.olean StarPLEndArms.lean && leanchecker StarPLEndArms && echo 'strict and kernel PASS StarPLEndArms'
+'StarAnnulus.PLGraph.Scene.node_of_aligned_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.BoxGeometry.interior_crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLEndArms
+lean -j1 -DwarningAsError=true -o StarPLCommonTime.olean StarPLCommonTime.lean && leanchecker StarPLCommonTime && echo 'strict and kernel PASS StarPLCommonTime'
+'StarAnnulus.SyncGrid.Samples.parity_after_joint_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCommonTime
+lean -j1 -DwarningAsError=true -o StarPLEndAligned.olean StarPLEndAligned.lean && leanchecker StarPLEndAligned && echo 'strict and kernel PASS StarPLEndAligned'
+'StarAnnulus.PLGraph.BoxGeometry.boundaryFiberEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.StripChart.aligned_not_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.StripChart.aligned_two_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.actual_grid_end_arms' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLEndAligned
+lean -j1 -DwarningAsError=true -o StarPLEndPorts.olean StarPLEndPorts.lean && leanchecker StarPLEndPorts && echo 'strict and kernel PASS StarPLEndPorts'
+'StarAnnulus.EndPorts.EndDomain.darts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.EndPorts.EndDomain.directed_edge_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLEndPorts
+lean -j1 -DwarningAsError=true -o StarPLEndProject.olean StarPLEndProject.lean && leanchecker StarPLEndProject && echo 'strict and kernel PASS StarPLEndProject'
+'StarAnnulus.SyncGrid.end_boundary_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.equivalent_fibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.end_cell_of_time_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLEndProject
+lean -j1 -DwarningAsError=true -o StarPLAxisArms.olean StarPLAxisArms.lean && leanchecker StarPLAxisArms && echo 'strict and kernel PASS StarPLAxisArms'
+'StarAnnulus.PLGraph.Scene.node_of_axis_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLGraph.BoxGeometry.interior_axis_crosses' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLAxisArms
+lean -j1 -DwarningAsError=true -o StarPLOpenLoops.olean StarPLOpenLoops.lean && leanchecker StarPLOpenLoops && echo 'strict and kernel PASS StarPLOpenLoops'
+'StarAnnulus.EndPorts.EndDomain.openLoopParam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.EndPorts.EndDomain.step_joins' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLOpenLoops
+lean -j1 -DwarningAsError=true -o StarPLAtlasBridge.olean StarPLAtlasBridge.lean && leanchecker StarPLAtlasBridge && echo 'strict and kernel PASS StarPLAtlasBridge'
+'StarAnnulus.PLAtlas.across_atlases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.choose_together' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLAtlasBridge
+lean -j1 -DwarningAsError=true -o StarPLSamplingMesh.olean StarPLSamplingMesh.lean && leanchecker StarPLSamplingMesh && echo 'strict and kernel PASS StarPLSamplingMesh'
+'StarAnnulus.Sampling.physical_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.near_time_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.near_end_patches' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingMesh
+lean -j1 -DwarningAsError=true -o StarPLLiftActual.olean StarPLLiftActual.lean && leanchecker StarPLLiftActual && echo 'strict and kernel PASS StarPLLiftActual'
+'StarAnnulus.Lift.lift_actual_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLLiftActual
+lean -j1 -DwarningAsError=true -o StarPLLiftCell.olean StarPLLiftCell.lean && leanchecker StarPLLiftCell && echo 'strict and kernel PASS StarPLLiftCell'
+'StarAnnulus.LiftCount.actualCorners' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.LiftCount.uSideEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.LiftCount.vSideEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLLiftCell
+lean -j1 -DwarningAsError=true -o StarPLGlobalCore.olean StarPLGlobalCore.lean && leanchecker StarPLGlobalCore && echo 'strict and kernel PASS StarPLGlobalCore'
+'StarAnnulus.LiftCount.first_closing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.LiftCount.closed_polygon_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLGlobalCore
+lean -j1 -DwarningAsError=true -o StarPLGlobalParity.olean StarPLGlobalParity.lean && leanchecker StarPLGlobalParity && echo 'strict and kernel PASS StarPLGlobalParity'
+'StarAnnulus.LiftCount.actual_lifted_intersection_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLGlobalParity
+lean -j1 -DwarningAsError=true -o StarPLActualIntersections.olean StarPLActualIntersections.lean && leanchecker StarPLActualIntersections && echo 'strict and kernel PASS StarPLActualIntersections'
+'StarAnnulus.LiftCount.all_root_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.LiftCount.actual_component_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLActualIntersections
+lean -j1 -DwarningAsError=true -o StarPLTripleEquiv.olean StarPLTripleEquiv.lean && leanchecker StarPLTripleEquiv && echo 'strict and kernel PASS StarPLTripleEquiv'
+'StarAnnulus.ActualStars.actual_triple_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ActualStars.actual_equiv_out' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ActualStars.actual_equiv_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTripleEquiv
+lean -j1 -DwarningAsError=true -o StarPLStarCriterion.olean StarPLStarCriterion.lean && leanchecker StarPLStarCriterion && echo 'strict and kernel PASS StarPLStarCriterion'
+'StarAnnulus.ActualStars.cyclic_from_shared_maps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ActualStars.actual_star_equal_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLStarCriterion
+lean -j1 -DwarningAsError=true -o StarPLStrictEntry.olean StarPLStrictEntry.lean && leanchecker StarPLStrictEntry && echo 'strict and kernel PASS StarPLStrictEntry'
+'StarAnnulus.StrictEntry.EndCounting.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.StrictEntry.strict_annulus_of_certified_atlases' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLStrictEntry
+lean -j1 -DwarningAsError=true -o StarPLTrueColor.olean StarPLTrueColor.lean && leanchecker StarPLTrueColor && echo 'strict and kernel PASS StarPLTrueColor'
+'StarAnnulus.StrictEntry.color_from_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTrueColor
+lean -j1 -DwarningAsError=true -o StarPLAxisWinding.olean StarPLAxisWinding.lean && leanchecker StarPLAxisWinding && echo 'strict and kernel PASS StarPLAxisWinding'
+'StarAnnulus.StrictEntry.lowerDartEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.StrictEntry.native_plane_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLAxisWinding
+lean -j1 -DwarningAsError=true -o StarPLStrictAssembly.olean StarPLStrictAssembly.lean && leanchecker StarPLStrictAssembly && echo 'strict and kernel PASS StarPLStrictAssembly'
+'StarAnnulus.StrictEntry.grid_projected_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.StrictEntry.NativeCounting.toCounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.StrictEntry.strict_annulus_from_native_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLStrictAssembly
+lean -j1 -DwarningAsError=true -o StarPLNormalizeBridge.olean StarPLNormalizeBridge.lean && leanchecker StarPLNormalizeBridge && echo 'strict and kernel PASS StarPLNormalizeBridge'
+'GridSeparator.normalized_of_native_atlas_build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.every_nonzero_winding_of_native_atlas_build' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNormalizeBridge
+lean -j1 -DwarningAsError=true -o StarPLBothEndPlanes.olean StarPLBothEndPlanes.lean && leanchecker StarPLBothEndPlanes && echo 'strict and kernel PASS StarPLBothEndPlanes'
+'StarAnnulus.SyncGrid.bothBoxFibers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.end_boundary_coeff_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.across_atlases_swapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLBothEndPlanes
+lean -j1 -DwarningAsError=true -o StarPLNativeSeams.olean StarPLNativeSeams.lean && leanchecker StarPLNativeSeams && echo 'strict and kernel PASS StarPLNativeSeams'
+'StarAnnulus.SyncGrid.native_flip_carrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.native_flip_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNativeSeams
+lean -j1 -DwarningAsError=true -o StarPLNativeCutFibers.olean StarPLNativeCutFibers.lean && leanchecker StarPLNativeCutFibers && echo 'strict and kernel PASS StarPLNativeCutFibers'
+'StarAnnulus.PLAtlas.SharedSamples.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLAtlas.across_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.EndCharts.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.actual_time_native_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNativeCutFibers
+lean -j1 -DwarningAsError=true -o StarPLNativeEndDomain.olean StarPLNativeEndDomain.lean && leanchecker StarPLNativeEndDomain && echo 'strict and kernel PASS StarPLNativeEndDomain'
+'StarAnnulus.PLAtlas.MidpointRule.trace_swapped_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.native_end_coface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.native_end_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNativeEndDomain
+lean -j1 -DwarningAsError=true -o StarPLReferenceFrame.olean StarPLReferenceFrame.lean && leanchecker StarPLReferenceFrame && echo 'strict and kernel PASS StarPLReferenceFrame'
+'StarAnnulus.ReferenceEnd.reference_coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.perturbed_relative_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_time_reference_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceFrame
+lean -j1 -DwarningAsError=true -o StarPLCommonDeltaRank.olean StarPLCommonDeltaRank.lean && leanchecker StarPLCommonDeltaRank && echo 'strict and kernel PASS StarPLCommonDeltaRank'
+'StarAnnulus.PLStar.choose_delta_for_both_dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLCommonDeltaRank
+lean -j1 -DwarningAsError=true -o StarPLTerminalSourceGeometry.olean StarPLTerminalSourceGeometry.lean && leanchecker StarPLTerminalSourceGeometry && echo 'strict and kernel PASS StarPLTerminalSourceGeometry'
+'StarAnnulus.SignedKuhn.support_collision_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.end_cross_chord_coface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.end_cross_chord_disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTerminalSourceGeometry
+lean -j1 -DwarningAsError=true -o StarPLMidCutFiber.olean StarPLMidCutFiber.lean && leanchecker StarPLMidCutFiber && echo 'strict and kernel PASS StarPLMidCutFiber'
+'StarAnnulus.SyncGrid.actual_fiber_from_shared_midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLMidCutFiber
+lean -j1 -DwarningAsError=true -o StarPLSamplingCommon.olean StarPLSamplingCommon.lean && leanchecker StarPLSamplingCommon && echo 'strict and kernel PASS StarPLSamplingCommon'
+'StarAnnulus.Sampling.exists_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.true_time_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.true_end_has_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingCommon
+lean -j1 -DwarningAsError=true -o StarPLReferenceNativeEval.olean StarPLReferenceNativeEval.lean && leanchecker StarPLReferenceNativeEval && echo 'strict and kernel PASS StarPLReferenceNativeEval'
+'StarAnnulus.ReferenceEnd.evalA_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.evalB_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.gridEval_wrapZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.relative_middle_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.relative_angle_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceNativeEval
+lean -j1 -DwarningAsError=true -o StarPLNativeNearMetric.olean StarPLNativeNearMetric.lean && leanchecker StarPLNativeNearMetric && echo 'strict and kernel PASS StarPLNativeNearMetric'
+'StarAnnulus.SyncGrid.near_on_lifted_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.SyncGrid.physicallyFar_flip_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNativeNearMetric
+lean -j1 -DwarningAsError=true -o StarPLSixPhysical.olean StarPLSixPhysical.lean && leanchecker StarPLSixPhysical && echo 'strict and kernel PASS StarPLSixPhysical'
+'StarAnnulus.PLAtlas.LocalLift.transport_from_options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.actual_job_captures' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSixPhysical
+lean -j1 -DwarningAsError=true -o StarPLFiniteNativeRegular.olean StarPLFiniteNativeRegular.lean && leanchecker StarPLFiniteNativeRegular && echo 'strict and kernel PASS StarPLFiniteNativeRegular'
+'StarAnnulus.CrossCell.ScalarAffine.det_of_finite_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ActualStars.native_match_no_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ActualStars.actual_regular_of_finite_native' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLFiniteNativeRegular
+lean -j1 -DwarningAsError=true -o StarPLSamplingSafe.olean StarPLSamplingSafe.lean && leanchecker StarPLSamplingSafe && echo 'strict and kernel PASS StarPLSamplingSafe'
+'StarAnnulus.Sampling.end_safe_native_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.safe_from_real_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.common_cutoff_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingSafe
+lean -j1 -DwarningAsError=true -o StarPLReferenceNativePhase.olean StarPLReferenceNativePhase.lean && leanchecker StarPLReferenceNativePhase && echo 'strict and kernel PASS StarPLReferenceNativePhase'
+'StarAnnulus.ReferenceEnd.raw_angle_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.phase_line_reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.vertex_time_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.interpolated_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_chart_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceNativePhase
+lean -j1 -DwarningAsError=true -o StarPLNativeArrangement.olean StarPLNativeArrangement.lean && leanchecker StarPLNativeArrangement && echo 'strict and kernel PASS StarPLNativeArrangement'
+'StarAnnulus.PLStar.choose_native_arrangement_with_other_4D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.NativeArrangement.no_native_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.NativeArrangement.closing_cell_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.NativeArrangement.actual_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNativeArrangement
+lean -j1 -DwarningAsError=true -o StarPLSamplingInterp.olean StarPLSamplingInterp.lean && leanchecker StarPLSamplingInterp && echo 'strict and kernel PASS StarPLSamplingInterp'
+'StarAnnulus.Sampling.eval_uniform_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.end_errors' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingInterp
+lean -j1 -DwarningAsError=true -o StarPLReferenceNativeCut.olean StarPLReferenceNativeCut.lean && leanchecker StarPLReferenceNativeCut && echo 'strict and kernel PASS StarPLReferenceNativeCut'
+'StarAnnulus.ReferenceEnd.common_cutVal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.common_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_closed_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_native_reference_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceNativeCut
+lean -j1 -DwarningAsError=true -o StarPLSamplingCutoffGlue.olean StarPLSamplingCutoffGlue.lean && leanchecker StarPLSamplingCutoffGlue && echo 'strict and kernel PASS StarPLSamplingCutoffGlue'
+'StarAnnulus.Sampling.cutoff_time_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.cutoff_end_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.actual_time_mid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.actual_end_mid_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingCutoffGlue
+lean -j1 -DwarningAsError=true -o StarPLNativeCyclic.olean StarPLNativeCyclic.lean && leanchecker StarPLNativeCyclic && echo 'strict and kernel PASS StarPLNativeCyclic'
+'StarAnnulus.PLStar.closing_from_two_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.separated_native_from_nearby' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.NativeArrangement.actual_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.PLStar.NativeArrangement.actual_regular_from_nearby' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+strict and kernel PASS StarPLNativeCyclic
+lean -j1 -DwarningAsError=true -o StarPLTripleBuilder.olean StarPLTripleBuilder.lean && leanchecker StarPLTripleBuilder && echo 'strict and kernel PASS StarPLTripleBuilder'
+'StarAnnulus.PLStar.choose_one_offset_for_both_views_and_terminal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StarAnnulus.PLStar.terminal_entry_after_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLTripleBuilder
+lean -j1 -DwarningAsError=true -o StarPLReferenceUnitReplacement.olean StarPLReferenceUnitReplacement.lean && leanchecker StarPLReferenceUnitReplacement && echo 'strict and kernel PASS StarPLReferenceUnitReplacement'
+'StarAnnulus.ReferenceEnd.midChord_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.midChord_contDiffAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.center_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.allCenters_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.unit_midpoint_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.correctedArray_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceUnitReplacement
+lean -j1 -DwarningAsError=true -o StarPLSamplingNearby.olean StarPLSamplingNearby.lean && leanchecker StarPLSamplingNearby && echo 'strict and kernel PASS StarPLSamplingNearby'
+'StarAnnulus.Sampling.MeshControl.strip_phase_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.native_nearby_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingNearby
+lean -j1 -DwarningAsError=true -o StarPLReferenceLiteralSamples.olean StarPLReferenceLiteralSamples.lean && leanchecker StarPLReferenceLiteralSamples && echo 'strict and kernel PASS StarPLReferenceLiteralSamples'
+'StarAnnulus.ReferenceEnd.literal_corrected_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.complex_interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_source_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.physical_mesh_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_source_affine_on_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceLiteralSamples
+lean -j1 -DwarningAsError=true -o StarPLSamplingWindow.olean StarPLSamplingWindow.lean && leanchecker StarPLSamplingWindow && echo 'strict and kernel PASS StarPLSamplingWindow'
+'StarAnnulus.Sampling.native_window_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.native_window_seam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.window_has_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.choose_native_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingWindow
+lean -j1 -DwarningAsError=true -o StarPLReferenceUniform.olean StarPLReferenceUniform.lean && leanchecker StarPLReferenceUniform && echo 'strict and kernel PASS StarPLReferenceUniform'
+'StarAnnulus.ReferenceEnd.midpoint_mesh_modulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_source_value_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceUniform
+lean -j1 -DwarningAsError=true -o StarPLReferenceGlobalNoise.olean StarPLReferenceGlobalNoise.lean && leanchecker StarPLReferenceGlobalNoise && echo 'strict and kernel PASS StarPLReferenceGlobalNoise'
+'StarAnnulus.ReferenceEnd.native_noise_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.half_coord_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.relative_noise_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.relative_noise_global' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceGlobalNoise
+lean -j1 -DwarningAsError=true -o StarPLReferenceTrueGauge.olean StarPLReferenceTrueGauge.lean && leanchecker StarPLReferenceTrueGauge && echo 'strict and kernel PASS StarPLReferenceTrueGauge'
+'StarAnnulus.ReferenceEnd.true_time_has_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.true_time_reference_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.true_initial_unit_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.true_ref_vertex_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_chart_referenceCommon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.common_midpoint_reference' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceTrueGauge
+lean -j1 -DwarningAsError=true -o StarPLSamplingTimeWindow.olean StarPLSamplingTimeWindow.lean && leanchecker StarPLSamplingTimeWindow && echo 'strict and kernel PASS StarPLSamplingTimeWindow'
+'StarAnnulus.Sampling.time_window_open' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_window_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_window_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.end_cover_of_time_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_cover_of_end_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingTimeWindow
+lean -j1 -DwarningAsError=true -o StarPLSamplingWindowCut.olean StarPLSamplingWindowCut.lean && leanchecker StarPLSamplingWindowCut && echo 'strict and kernel PASS StarPLSamplingWindowCut'
+'StarAnnulus.Sampling.native_cut_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.native_window_domain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.cyclic_from_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingWindowCut
+lean -j1 -DwarningAsError=true -o StarPLReferencePairAffine.olean StarPLReferencePairAffine.lean && leanchecker StarPLReferencePairAffine && echo 'strict and kernel PASS StarPLReferencePairAffine'
+'StarAnnulus.ReferenceEnd.sheet_root_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.affine_pair_is_jacobian' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferencePairAffine
+lean -j1 -DwarningAsError=true -o StarPLSamplingResidual.olean StarPLSamplingResidual.lean && leanchecker StarPLSamplingResidual && echo 'strict and kernel PASS StarPLSamplingResidual'
+'StarAnnulus.Sampling.interpolated_tie_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.interpolated_boundary_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingResidual
+lean -j1 -DwarningAsError=true -o StarPLSamplingTimeFiber.olean StarPLSamplingTimeFiber.lean && leanchecker StarPLSamplingTimeFiber && echo 'strict and kernel PASS StarPLSamplingTimeFiber'
+'StarAnnulus.Sampling.end_charts_for_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_graph_cut_in_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_midpoint_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.native_fiber_of_window_scenes' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingTimeFiber
+lean -j1 -DwarningAsError=true -o StarPLReferenceCentered.olean StarPLReferenceCentered.lean && leanchecker StarPLReferenceCentered && echo 'strict and kernel PASS StarPLReferenceCentered'
+'StarAnnulus.ReferenceEnd.centered_array_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.centered_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.centered_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_noise_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_centered_affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceCentered
+lean -j1 -DwarningAsError=true -o StarPLNormalizedAssembly.olean StarPLNormalizedAssembly.lean && leanchecker StarPLNormalizedAssembly && echo 'strict and kernel PASS StarPLNormalizedAssembly'
+'StarAnnulus.NativeAssembly.choose_about_correction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.RefAnalytic.actual_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.TimeSide.parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.literal_time_common_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.matched_native_end_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.physical_native_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.PhysicalBuild.native_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.normalized_from_physical_build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.literal_window_eligibility' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.oddAnnularHomotopy_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.oddAnnularHomotopy_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.oddAnnularHomotopy_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.oddAnnularHomotopy_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLNormalizedAssembly
+lean -j1 -DwarningAsError=true -o StarPLSamplingResidualUse.olean StarPLSamplingResidualUse.lean && leanchecker StarPLSamplingResidualUse && echo 'strict and kernel PASS StarPLSamplingResidualUse'
+'StarAnnulus.Sampling.residual_control' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.time_boundary_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.end_boundary_clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.genuine_terminal_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.Sampling.genuine_terminal_error_on_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingResidualUse
+lean -j1 -DwarningAsError=true -o StarPLReferenceCenteredCount.olean StarPLReferenceCenteredCount.lean && leanchecker StarPLReferenceCenteredCount && echo 'strict and kernel PASS StarPLReferenceCenteredCount'
+'StarAnnulus.ReferenceEnd.actual_reference_value_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.actual_reference_phase_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.centered_actual_reference_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.centered_actual_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceCenteredCount
+lean -j1 -DwarningAsError=true -o StarPLLiteralAssembly.olean StarPLLiteralAssembly.lean && leanchecker StarPLLiteralAssembly && echo 'strict and kernel PASS StarPLLiteralAssembly'
+'StarAnnulus.NativeAssembly.literal_time_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.literal_native_near' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.timeSideFromLiteral_mid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.terminalSideFromLiteral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.physical_build_of_controlled_literal' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+strict and kernel PASS StarPLLiteralAssembly
+lean -j1 -DwarningAsError=true -o StarPLLiteralSelection.olean StarPLLiteralSelection.lean && leanchecker StarPLLiteralSelection && echo 'strict and kernel PASS StarPLLiteralSelection'
+'StarAnnulus.NativeAssembly.literal_quantitative_of_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StarAnnulus.NativeAssembly.sufficiently_fine_even_mesh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.sampling_control_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.physical_build_of_sampling_and_reference' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'StarAnnulus.NativeAssembly.RefAnalytic.ofCentered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.NativeAssembly.physical_build_of_reference_controls_on_fine_meshes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GridSeparator.normalized_of_literal_reference_controls' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLLiteralSelection
+Baseline wrapper footer was interrupted by an edit after all 121 paired checks; this was not a Lean or kernel failure. The fixed wrapper finished normally below.
+
+=== Final dependency closure (7 remaining cold sources) ===
+Source-only project modules: 128
+Lean (version 4.29.0, x86_64-unknown-linux-gnu, commit 98dc76e3c0a9b856c9b98726b713fb04fab16740, Release)
+lean -j1 -DwarningAsError=true -o StarPLReferenceBudgets.olean StarPLReferenceBudgets.lean && leanchecker StarPLReferenceBudgets && echo 'strict and kernel PASS StarPLReferenceBudgets'
+'StarAnnulus.ReferenceEnd.total_and_residual_packed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.exists_shared_residual_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceBudgets
+lean -j1 -DwarningAsError=true -o GridRectangleMeaning.olean GridRectangleMeaning.lean && leanchecker GridRectangleMeaning && echo 'strict and kernel PASS GridRectangleMeaning'
+'GridSeparator.sqrt3_rectangle_in_scaled_separator_of_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GridSeparator.rectangle_of_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_rectangle_in_compact_separator_of_normalized' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GridSeparator.sqrt3_rectangle_in_winding_loop_of_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.short_side_unit_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS GridRectangleMeaning
+lean -j1 -DwarningAsError=true -o StarPLReferenceWindowGate.olean StarPLReferenceWindowGate.lean && leanchecker StarPLReferenceWindowGate && echo 'strict and kernel PASS StarPLReferenceWindowGate'
+'StarAnnulus.ReferenceEnd.reference_window_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_gate_smallbox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_cutoff_inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.physical_far_from_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_root_window_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLReferenceWindowGate
+lean -j1 -DwarningAsError=true -o Sqrt3EuclideanOutput.olean Sqrt3EuclideanOutput.lean && leanchecker Sqrt3EuclideanOutput && echo 'strict and kernel PASS Sqrt3EuclideanOutput'
+'GridSeparator.quantifiedOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS Sqrt3EuclideanOutput
+lean -j1 -DwarningAsError=true -o StarPLSamplingReferenceRadii.olean StarPLSamplingReferenceRadii.lean && leanchecker StarPLSamplingReferenceRadii && echo 'strict and kernel PASS StarPLSamplingReferenceRadii'
+'StarAnnulus.ReferenceEnd.reference_balls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'StarAnnulus.ReferenceEnd.reference_radii' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS StarPLSamplingReferenceRadii
+lean -j1 -DwarningAsError=true -o StarPLReferenceFineMesh.olean StarPLReferenceFineMesh.lean && leanchecker StarPLReferenceFineMesh && echo 'strict and kernel PASS StarPLReferenceFineMesh'
+'StarAnnulus.ReferenceEnd.exists_reference_center_on_fine_meshes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+strict and kernel PASS StarPLReferenceFineMesh
+lean -j1 -DwarningAsError=true -o Sqrt3Annulus.olean Sqrt3Annulus.lean && leanchecker Sqrt3Annulus && echo 'strict and kernel PASS Sqrt3Annulus'
+'StarAnnulus.NativeAssembly.reference_controls_from_true_start' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GridSeparator.true_reference_controls_for_odd_power_starts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_odd_annulus_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_annular_separator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_annular_nonzero_winding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_annular_separator_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridSeparator.sqrt3_annular_winding_edge_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+strict and kernel PASS Sqrt3Annulus
+Cold strict build and ordinary checker completed.
+
+All 128 module names have exactly one PASS; no placeholders or extra axioms in the checked endpoint.

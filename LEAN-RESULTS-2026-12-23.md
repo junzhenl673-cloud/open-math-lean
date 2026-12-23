@@ -108,6 +108,7 @@ the pinned toolchain, and verification evidence.
 | [Exact thin rectangles on folded true arcs under a weighted envelope](peg-folded-weighted-peano-lean429-source.zip) | Given two continuous height crossings whose actual points satisfy the stated signed quadratic envelope with nonzero determinant and a single real margin budget, their fixed original open arcs contain exact rectangles for every 0<beta≤beta_0, with normalized half-diagonal >3/8. Does not need graphs or injectivity, but does not obtain the required envelope on arbitrary Jordan curves. |
 | [Linearly many separated remote-stage square witnesses](elliptic-remote-proportional-band-separated-lean429-source.zip) | For each fixed 0<eta<1 and all late n on the explicit elliptic clock, every old stage with eta n≤k<n yields a genuine current-ramp marked square with its other three vertices on the old final half-turn and side at least S_k. The actual marked times increase strictly in k, and the marked curve points are distinct. At least (1−eta)n/2 marked witnesses for all sufficiently late n. |
 | [Three half-frequency rows cannot have two rank-four overlaps in the stated frame](frankl-three-half-rows-rank-four-overlap-lean429-source.zip) | In the stated actual large Cap 7 three-half-row frame, two of the three true pair-join intersections having rank four is impossible. A same-physical-anchor rank-three case with the specified genuine rank-two central core yields the two required overlaps. The empty rank-two host case still requires the explicit overlap premise. |
+| [At least twenty reciprocal cover pairs in the sixteen-point model](frankl-sixteen-twenty-reciprocal-cover-pairs-lean429-source.zip) | Under the same genuine reduced sixteen-point, eight-terminal, Twins and low-pair-rank assumptions, proves at least twenty actual reciprocal cover pairs. Includes the independent four-full/three-near/no-fifth and five-full/one-near/at-most-one-fifth exclusions. Not a full sixteen-point exclusion. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -218,4 +219,5 @@ e078ec3df2177a7a713f05035bd918c5dcd6cffe9b7db2d0f1e60924a084634a  frankl-sixteen
 c621d1bd50d69e66b1a899db6ec8097816d19f1921329b6dab63c60ad4abc992  peg-folded-weighted-peano-lean429-source.zip
 7ceae88bbf871cda3b2d6bf97602c502f2aafd6264df4560213f9161310fa63e  elliptic-remote-proportional-band-separated-lean429-source.zip
 be8dc6fea05a604b7e6886192d6ca7c19fb8440bfe55456bcfed9ca3156b9197  frankl-three-half-rows-rank-four-overlap-lean429-source.zip
+9e5b5cac62b38c33fdafde2937fbea025c9b9101f9bc74c3e79c770b38d40f10  frankl-sixteen-twenty-reciprocal-cover-pairs-lean429-source.zip
 ```

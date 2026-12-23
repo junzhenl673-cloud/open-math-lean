@@ -19,6 +19,7 @@ the pinned toolchain, and verification evidence.
 | [Exact dynamic cutoff for elliptic 3+1 rectangles](ellipse-dynamic-cutoff-lean429-source.zip) | On one explicit family of curves with a fixed time schedule, true macroscopic √3:1 rectangles with three vertices on the preceding plateau and one on the ramp persist exactly up to the sharp ellipse parameter, including equality. Not a result about arbitrary Jordan curves or unrestricted timings. |
 | [Sharp elliptic 3+1 cutoff for every fixed ratio k ≥ √2](ellipse-k-sharp-dynamic-cutoff-lean429-source.zip) | Extends the preceding √3:1 classification to every fixed k ≥ √2 on that same spiral and marked itinerary, including the true critical case. The late-stage index and short-side fraction can depend on the parameters. |
 | [An explicit folded-drop Jordan curve: all ratios and an action obstruction](folded-drop-jordan-all-ratios-action-lean429-source.zip) | True Jordan embedding; each prescribed sufficiently late three-turn window on its original arm has rectangles of every positive aspect ratio. Real action on late blocks precludes a finite endpoint primitive. The inference using Asano–Ike is a separate written argument, not part of the Lean formalization. |
+| [All ratios in one explicit folded normal-copy window](normal-copy-folded-window-lean429-source.zip) | A simple non-centrally symmetric arc has every positive short-to-long ratio in the same true three-turn window, with actual angular backtracking and non-Lipschitz radial data on one specified opposite passage. Not a closed-Jordan or every-tail claim. |
 | [Nonresonant convex-shell distorted spirals](nonresonant-convex-spiral-lean429-source.zip) | Specified rectangles in arbitrarily late true three-turn windows under a fixed convex-shell approximation. No differentiability assumption. |
 | [Actual spiral plateau and phase transport](actual-spiral-phase-plateau-lean429.zip) | A separate theorem for true phase windows on paths satisfying the long-plateau radii conditions, including phase backtracking. |
 
@@ -44,4 +45,5 @@ c025747969c55620b86bc726b6f95763fa11dd0ef463c8496b3aa35f1440016c  covering-numbe
 9be9acd8dedd892645653e8bd9b9b802ee8ff998d26d5cfbcad1bf520ca9499b  ellipse-dynamic-cutoff-lean429-source.zip
 3f5dc4e295dd9f122748fa24ca1770884212a69df147878dbc231efc8dde92f4  frankl-fourteen-low-pair-lean429-source.zip
 6a49b8ba773299a73c3625d1c7fb2cd93b7af5fd5fdfa528a9346e127ebfb2bb  ellipse-k-sharp-dynamic-cutoff-lean429-source.zip
+19d179a0e7f83269a819b447d4e9d5c329cc1f6458c3ef0519b45c239a842030  normal-copy-folded-window-lean429-source.zip
 ```

@@ -69,6 +69,8 @@ the pinned toolchain, and verification evidence.
 | [Tilted thin rectangles on asymmetric open sides](peg-asymmetric-curved-rail-no-axis-lean429-source.zip) | Two actual open sides of one specified ambient deformation admit exact rectangles for every ratio in (0, 1/62], with half-diagonal >14, although their union has no nondegenerate axis-parallel rectangle. The axis exclusion does not concern the rest of the closed boundary, and this is not an arbitrary-Jordan result. |
 | [Exact fixed-turn square classification](elliptic-fixed-turn-classification-lean429-source.zip) | On the same explicit exact-floor elliptic clock, classifies the fixed three preceding half-turn assignments that admit actual macroscopic squares on all late stages. Ordered and unordered assignments have separate exact criteria. This neither allows the indices to vary with stage nor concerns arbitrary Jordan curves. |
 | [Sixteen reciprocal cover pairs](frankl-sixteen-sixteen-reciprocal-cover-pairs-lean429-source.zip) | Any genuine reduced 16-point Frankl model with exactly eight terminals, Twins, and every pair-closure rank at most four must contain at least 16 unordered pairs with mutual actual coverage. Strengthens 15 to 16; not an exclusion of that subclass or a result about deletion-response cycles. |
+| [Rank-three anchored host lines and a true next deletion](frankl-wide-rank-three-anchored-lines-lean429-source.zip) | With more than 450,816 rows and the specified genuine nonempty-section seven-exterior frame, Cap 7 and an actual wide exit, classifies proper host cuts through their true singleton core and gives a next lossless deletion for a large transversal, retaining at least seven exterior terminals. This is not the rank-two empty-host case. |
+| [Simultaneous restriction of rank-three host transversals](frankl-wide-rank-three-batch-restriction-lean429-source.zip) | In the stated anchored frame, simultaneously deletes every large rank-two empty-section transversal by retaining two actual generators per deleted coordinate. Reflects original row inclusion and preserves the core and both half-frequency rows, with exact terminal accounting. No claim that the batch output remains wide. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -140,4 +142,6 @@ e7b17e8f43fa8108d93445421f60a963a5f672951c37524fcdd107d72544b722  elliptic-fixed
 2c6409e868076e2a9f6b1b2448da37f723c51cf799d87af7f55a947488903af4  peg-asymmetric-curved-rail-no-axis-lean429-source.zip
 aadafc5a02cbc63fd8ee417d097d845884d248a4c37fd015ef6c95a178e51923  elliptic-fixed-turn-classification-lean429-source.zip
 ca76f364b15bd08f00ee54dc6bdfdb94bc29b796f2c8048503047b7f93b2c32c  frankl-sixteen-sixteen-reciprocal-cover-pairs-lean429-source.zip
+b98c4747126620914020df5b3f57904e8f62b933aa14d4a1e1fb6bb81b548424  frankl-wide-rank-three-anchored-lines-lean429-source.zip
+6ad32ec9682dacf474b6f330389b45cdec48d867f288be79c77d11c02da805b7  frankl-wide-rank-three-batch-restriction-lean429-source.zip
 ```

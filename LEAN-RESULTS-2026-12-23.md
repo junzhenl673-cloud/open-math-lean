@@ -104,6 +104,7 @@ the pinned toolchain, and verification evidence.
 | [Actual mixed residual star on a single four-extension Frankl core](frankl-height-eight-residual-mixed-star-lean429-source.zip) | At the same actual core with exactly four rank-six expansions and at least seven ground points in the core, two actual residual edges of opposite head color exclude triple co-occurrence of their three physical representatives and force opposite leaf frequency gaps. Does not assert such a core or color pattern exists. |
 | [At least nineteen reciprocal cover pairs in the sixteen-point model](frankl-sixteen-nineteen-reciprocal-cover-pairs-lean429-source.zip) | Under the original genuine reduced sixteen-point, eight-terminal, Twins and low pair-closure-rank assumptions only, the true mutual coverage count is at least nineteen. This strengthens eighteen to nineteen; it does not exclude the sixteen-point model. |
 | [Exclusion of the large distinct-anchor rank-three dual-host case](frankl-three-half-rows-distinct-anchor-exclusion-lean429-source.zip) | Under the stated genuine Cap 7 frame with three actual rank-three half-frequency rows, at least two real exterior terminals in each host, five retained rigid terminals and distinct physical anchors, more than 1,057,024 rows are impossible. Does not exclude the same-anchor or rank-two cases. |
+| [An actual square from a remote plateau on the explicit elliptic clock](elliptic-remote-half-square-lean429-source.zip) | With k=floor(n/2), every sufficiently late n has four distinct actual square points: one in the genuine current open ramp and three in the last true open half-turn of the old plateau k. The side is at least S_k while S_n/S_k tends to zero. No claim about every other old stage or arbitrary Jordan curves. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -210,4 +211,5 @@ d57a2b7cd5b919900d448b53b885cf060e3ae9b7e3e1a8ee68e7382a17bcaba9  frankl-sixteen
 e207f6bf8d6d7b52f7e1cb5023a4e221f588543d039f084fbe5d385e60adaae9  frankl-height-eight-residual-mixed-star-lean429-source.zip
 e078ec3df2177a7a713f05035bd918c5dcd6cffe9b7db2d0f1e60924a084634a  frankl-sixteen-nineteen-reciprocal-cover-pairs-lean429-source.zip
 5f34d0ff6ead94fb0e62fb93ce9581dc72294dde3aee5dc4abf0f55aaab5d7d6  frankl-three-half-rows-distinct-anchor-exclusion-lean429-source.zip
+281f6bb05c34a23fda4afb0e0ae3d6a9536372fde95119aa9048b1f9ebb9ccc5  elliptic-remote-half-square-lean429-source.zip
 ```

@@ -15,6 +15,7 @@ the pinned toolchain, and verification evidence.
 | [Eight-terminal reduced counterexample size](frankl-eight-reduced-height-2pow37-lean429.zip) | Fewer than 2^37 rows under the exact Cap 7 and deletion-Twins hypotheses. The rank-three heavy-cluster argument is included. A size obstruction, not an exhaustive proof. |
 | [Three 13-point ownership patterns](frankl-eight-low-rank-11122-lean429.zip) | Excludes the specified low-rank patterns (1,1,2,2), (1,1,1,2,3), and (1,1,1,2,2) under the stated assumptions. No claim about all 13-point models. |
 | [Frankl: thirteen-point, eight-terminal, low-pair-rank Twins subclass](https://github.com/junzhenl673-cloud/open-math-lean/blob/32f05bd037dfe2f3985b3557cc4f36e9581f8231/Frankl-Height8-Thirteen-LowPairs-source.zip) | Excludes this entire restricted subclass, including the seven normalized cases. Not the general thirteen-point or height-eight conjecture. |
+| [Exact dynamic cutoff for elliptic 3+1 rectangles](ellipse-dynamic-cutoff-lean429-source.zip) | On one explicit family of curves with a fixed time schedule, true macroscopic √3:1 rectangles with three vertices on the preceding plateau and one on the ramp persist exactly up to the sharp ellipse parameter, including equality. Not a result about arbitrary Jordan curves or unrestricted timings. |
 | [An explicit folded-drop Jordan curve: all ratios and an action obstruction](folded-drop-jordan-all-ratios-action-lean429-source.zip) | True Jordan embedding; each prescribed sufficiently late three-turn window on its original arm has rectangles of every positive aspect ratio. Real action on late blocks precludes a finite endpoint primitive. The inference using Asano–Ike is a separate written argument, not part of the Lean formalization. |
 | [Nonresonant convex-shell distorted spirals](nonresonant-convex-spiral-lean429-source.zip) | Specified rectangles in arbitrarily late true three-turn windows under a fixed convex-shell approximation. No differentiability assumption. |
 | [Actual spiral plateau and phase transport](actual-spiral-phase-plateau-lean429.zip) | A separate theorem for true phase windows on paths satisfying the long-plateau radii conditions, including phase backtracking. |
@@ -38,4 +39,5 @@ a4dcf2f48d77d821ff13dcd29061c5bc5149fbacaa33dbe99862cb3b1256fa9a  nonresonant-co
 c025747969c55620b86bc726b6f95763fa11dd0ef463c8496b3aa35f1440016c  covering-number-14-6-3-verified-lean429-source.zip
 784dfc12491222815d57c72cd3e49320a5be0e8955549029185e8a11f69b0e0d  Frankl-Height8-Thirteen-LowPairs-source.zip
 9f9ad0553de42bf577e3c49eef2c88ba2e66e60550d35f2f6361129acdf3f04d  folded-drop-jordan-all-ratios-action-lean429-source.zip
+9be9acd8dedd892645653e8bd9b9b802ee8ff998d26d5cfbcad1bf520ca9499b  ellipse-dynamic-cutoff-lean429-source.zip
 ```

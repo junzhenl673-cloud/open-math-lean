@@ -92,6 +92,8 @@ the pinned toolchain, and verification evidence.
 | [The five-full no-near profile is impossible at any fifth count](frankl-sixteen-five-full-no-near-any-fifth-lean429-source.zip) | In the genuine sixteen-point, eight-terminal, Twins, low pair-rank model, excludes five full helpers with no near helper, without restrictions on the number of degree-five helpers or on reciprocity. Distinct from the pure six-full theorem. |
 | [Exact rectangles for continuous graphs under a quadratic error budget](peg-continuous-quadratic-graph-window-lean429-source.zip) | For two actual continuous graphs in one normalized window, explicit quadratic-error and geometric inequalities yield an entire thin band of exact ratios on the same two open arcs, without differentiability. This formal package does not infer those inequalities from Peano expansions or cover arbitrary Jordan curves. |
 | [No alternating residual four-cycle on a single real Frankl core](frankl-height-eight-residual-no-alternating-cycle-lean429-source.zip) | Under Cap 7 on one actual high-pair core, true residual edges meeting the two actual heads have disjoint color classes and a real degree threshold, which forbids an alternating four-edge cycle. Does not assert enough residual edges exist on a given core. |
+| [Free-time square localization on the explicit elliptic clock](elliptic-free-time-platform-rigidity-lean429-source.zip) | For a square with an actual closed-ramp marked vertex and side between fixed positive multiples d S_n and D S_n on the explicit clock, the three other actual times, initially unrestricted, must eventually lie on the true preceding open plateau. No claim for all edge scales or arbitrary Jordan curves. |
+| [Three actual half-frequency rows and their double-incidence layer](frankl-three-half-rows-double-layer-lean429-source.zip) | In the specified actual three-row Frankl frame with distinct rank-five joins, no pair join absorbs the third row. The rows seeing at least two of the half-frequency rows number at least ceiling(m/2)+s, where s is the size of their union, and each actual final ground coordinate occurs in at least s such rows. Does not rule out the entire frame. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -186,4 +188,6 @@ c2cf9395c96ce292af6a689d80ec548a083f7ca9f2ef5c96fa3d17b3365259ec  frankl-sixteen
 c321873d122906699d7b4597c90728c6666cee9a285806290854b164d67cbf48  frankl-sixteen-five-full-no-near-any-fifth-lean429-source.zip
 c9d3fa9964bce137aac3da3ed87079977d165b7f400e36b900814c981c28bdb4  peg-continuous-quadratic-graph-window-lean429-source.zip
 05eb60d81962e10b9a890609f4db775e7d36ce7a082f88231dc708740b41be15  frankl-height-eight-residual-no-alternating-cycle-lean429-source.zip
+e54b777e855ac32b71ff9b7a2aec300ed1aa8144ab0fe73c422b049a8ab6dad9  elliptic-free-time-platform-rigidity-lean429-source.zip
+93238e61ec894a2e164e3c7c6ea73519135a1258d39c6c9ea8e6953aac98bf82  frankl-three-half-rows-double-layer-lean429-source.zip
 ```

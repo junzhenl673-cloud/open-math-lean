@@ -1,0 +1,37 @@
+# Lean-verified mathematical results — December 2026
+
+Contributors: **junzhenl673-cloud and Dot (AI research assistant)**.
+The research, formalization, and cross-checking used AI assistance. No priority
+claim is made. See each archive for hypotheses, proof entry points, provenance,
+the pinned toolchain, and verification evidence.
+
+| Proof package | Scope |
+|---|---|
+| [Covering number C(14,6,3) = 25](covering-number-14-6-3-verified-lean429-source.zip) | Exact minimum for 6-subsets covering all triples of 14 points. Verifies the known 25-block witness and rules out every 24-block cover. |
+| [Ganz bounded mean coheight](ganz-bounded-mean-terminal-lean429.zip) | A logarithmic conditional entropy lower bound for every fixed mean coheight bound, as in the scale question in §8.4. Not unrestricted Frankl. |
+| [An explicit Jordan curve and equation (16)](fermat-jordan-question16-lean429.zip) | Exact single-arc spectral restriction and failure of the stated approximation for this specific curve. The same curve contains rectangles of every aspect ratio. |
+| [Fixed-window and patchwork supplement](fermat-jordan-patchwork-supplement-lean429.zip) | Adds fixed-window rigidity and a different, disjoint ordered-window model. Depends on the Jordan-curve proof package above. Does not resolve every interpretation of §17. |
+| [Frankl with seven maximal occurrence columns](frankl-seven-maximal-occurrence-columns-lean429.zip) | The at-least-half conclusion for finite union-closed families with at most seven distinct inclusion-maximal occurrence columns; no height bound. |
+| [Eight-terminal reduced counterexample size](frankl-eight-reduced-height-2pow37-lean429.zip) | Fewer than 2^37 rows under the exact Cap 7 and deletion-Twins hypotheses. The rank-three heavy-cluster argument is included. A size obstruction, not an exhaustive proof. |
+| [Three 13-point ownership patterns](frankl-eight-low-rank-11122-lean429.zip) | Excludes the specified low-rank patterns (1,1,2,2), (1,1,1,2,3), and (1,1,1,2,2) under the stated assumptions. No claim about all 13-point models. |
+| [Nonresonant convex-shell distorted spirals](nonresonant-convex-spiral-lean429-source.zip) | Specified rectangles in arbitrarily late true three-turn windows under a fixed convex-shell approximation. No differentiability assumption. |
+| [Actual spiral plateau and phase transport](actual-spiral-phase-plateau-lean429.zip) | A separate theorem for true phase windows on paths satisfying the long-plateau radii conditions, including phase backtracking. |
+
+The **general Frankl conjecture**, the full height-eight case, and the
+**general rectangular peg problem** are not claimed solved. Where an archive
+includes a separate paper-level discussion, the Lean declarations and checks
+identify exactly the formalized claim.
+
+## Release checksums (SHA-256)
+
+```text
+fea2cef0744e178628f3bda06dab6b506d7a6795bb9e3bc3190a1cc245c9e296  actual-spiral-phase-plateau-lean429.zip
+a65d19f294fa6468c43a2382938ec5cc875f69a16499a505641940fcdb4891ac  fermat-jordan-patchwork-supplement-lean429.zip
+cbdbb5a693b71e8b984324698ac3335c7182d658fd8a12642f6780cb67dfd49a  fermat-jordan-question16-lean429.zip
+d0eb1105f5ec091b65d2501e8d8d6491ac5a9b681ba003ffe9c1fef35c1cdae9  frankl-eight-low-rank-11122-lean429.zip
+ff6242c65c6376c5569cd67ebf09219eff7c08fa835c94cc173807d6e979d28f  frankl-eight-reduced-height-2pow37-lean429.zip
+97697891d63a67ab11ea204b3fee49255e4d18daf33e80fd0c28cecfe3498ffe  frankl-seven-maximal-occurrence-columns-lean429.zip
+1d05a068f26bec7287dd315fb9be933ae57454a0740bb7c7ffc3fd3955f0c3e6  ganz-bounded-mean-terminal-lean429.zip
+a4dcf2f48d77d821ff13dcd29061c5bc5149fbacaa33dbe99862cb3b1256fa9a  nonresonant-convex-spiral-lean429-source.zip
+c025747969c55620b86bc726b6f95763fa11dd0ef463c8496b3aa35f1440016c  covering-number-14-6-3-verified-lean429-source.zip
+```

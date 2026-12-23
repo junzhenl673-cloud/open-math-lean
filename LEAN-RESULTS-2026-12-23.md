@@ -87,6 +87,8 @@ the pinned toolchain, and verification evidence.
 | [Two real exterior terminals in the second Frankl host](frankl-wide-dual-host-exterior-two-lean429-source.zip) | Under the stated genuine dual-host hypotheses the second host has two real exterior terminals, or obtains at least two after one further lossless deletion with both previous geometry and frequencies preserved. The rank-two second host needs no further deletion. Does not exclude the three-half-row geometry. |
 | [Five-full one-near Frankl profile excluded at every reciprocity count](frankl-sixteen-five-full-one-near-all-reciprocity-lean429-source.zip) | For the genuine reduced sixteen-point model with eight terminals, Twins and pair-closure rank at most four, excludes the entire five-full/one-near/no-fifth helper profile, with no reciprocity-count or common-response hypothesis. Other helper profiles remain. |
 | [Rank-six extensions cannot all share a roof](frankl-height-eight-high-pair-roof-defect-lean429-source.zip) | For an actual original high pair under Cap 7, no real row contains all of its real rank-six upper rows. A separate exact code ledger for the same pair shows that if it has exactly four extensions and a core of at least seven points, then no real row contains more than two of them. Does not exclude all high pairs. |
+| [At least seventeen reciprocal covers in the true sixteen-point model](frankl-sixteen-seventeen-reciprocal-cover-pairs-lean429-source.zip) | A genuine reduced sixteen-point Frankl model with eight terminals, Twins, and all pair-closure ranks at most four must have at least seventeen unordered actual reciprocal coverage pairs. The all-six-full/no-near/no-fifth helper profile is excluded regardless of reciprocity count. Not a full sixteen-point exclusion. |
+| [Distinct rank-five joins of two actual Frankl hosts](frankl-wide-dual-host-distinct-rank-five-lean429-source.zip) | Under the stated actual rank-three central row and two-host shape hypotheses with at least two exterior terminals per host and more than 1,057,024 rows, both host joins with the central row are actual rank-five rows and are distinct. Does not classify the third join or exclude all such configurations. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -176,4 +178,6 @@ ff93f64af0d214338bc657ea8f7933de9898ee1f16ade8bdfaf0e59440c0a71f  frankl-sixteen
 3cf150ee431ef5159961b5f7dab951f72bd1253cf0958e9efdc0b5ca59768e40  frankl-wide-dual-host-exterior-two-lean429-source.zip
 5c71631634652e012fa5174a53ce8e35d384fd39971886aacaabe6fe4db74505  frankl-sixteen-five-full-one-near-all-reciprocity-lean429-source.zip
 752ed8aa33b0cc34e8b47f323e2b6a88181aef2996ed8b439a022c62bf56b257  frankl-height-eight-high-pair-roof-defect-lean429-source.zip
+c2cf9395c96ce292af6a689d80ec548a083f7ca9f2ef5c96fa3d17b3365259ec  frankl-sixteen-seventeen-reciprocal-cover-pairs-lean429-source.zip
+474b0a8fba5bbb857ef43ce969f0dabe6221001aacc5143ecdd7d766ceacef80  frankl-wide-dual-host-distinct-rank-five-lean429-source.zip
 ```

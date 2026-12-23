@@ -77,6 +77,8 @@ the pinned toolchain, and verification evidence.
 | [A uniform positive square theorem for moving elliptic half-turns](elliptic-moving-turn-positive-lean429-source.zip) | On the same exact-floor elliptic clock, one sufficiently late cutoff works for every stage-dependent ordered choice m_i≤2n with m_0≤m_2 and m_1<m_2. The four distinct actual points land on the true open ramp and selected prior half-turns, with square side at least S_n. No moving negative direction or arbitrary Jordan claim. |
 | [Four real rank-six rows for a high pair from thirteen labels](frankl-height-eight-high-pair-thirteen-labels-lean429-source.zip) | Under Cap 7, exactly eight genuine terminals and at least thirteen ground labels, any actual high pair has at least four actual rank-six upper rows, without Twins. At twelve labels, exactly three would force an explicit residual layout; that layout is not excluded here. |
 | [Two remaining helper profiles at sixteen reciprocal pairs](frankl-sixteen-cover-two-frontier-profiles-lean429-source.zip) | Under the same true sixteen-point Frankl hypotheses and exactly sixteen reciprocal pairs, only helper profiles (5 full, 1 near, 0 fifth) or (6 full, 0 near, 0 fifth) remain. Neither profile is excluded here. |
+| [Four real rank-six extensions from twelve labels](frankl-height-eight-high-pair-twelve-labels-lean429-source.zip) | Under Cap 7, exactly eight actual terminals and at least twelve ground labels, an arbitrary actual pair with closure rank at least five has at least four distinct actual rank-six upper rows, without Twins. Strengthens the earlier thirteen-label cutoff; does not rule out high pairs. |
+| [A further true lossless deletion after rank-three host stabilization](frankl-wide-rank-three-remaining-p-drop-lean429-source.zip) | For the specified original seven-exterior Cap 7 model, exact-gap-two remaining exceptional terminal, actual nonempty first deletion to a wide host, and more than 8,661,120 rows, the stabilized batch still has a wide host and the remaining exceptional terminal has no Twin and can be deleted losslessly. Does not impose a nonempty section on that terminal or claim a second host. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -156,4 +158,6 @@ fc7407bbca13e09eb692bdaa8bbc6746e3d2efc37c7c62c07c0da91d3f22e4b0  frankl-sixteen
 c4c442e9d1907860a7399ad34ff38940ab7f8c2ce167ff7a7c2656e9f23efca4  elliptic-moving-turn-positive-lean429-source.zip
 892cb79c2e0785a7d913f541dced22460a4178b7f09e8254cfa7aad8ad537df6  frankl-height-eight-high-pair-thirteen-labels-lean429-source.zip
 9155f9cc1a25a1eb81af3e3885eeb3e4f48f9a6ffe3418719c2bca55506c0a1a  frankl-sixteen-cover-two-frontier-profiles-lean429-source.zip
+adae09d4fe9c9ae153f8c6d8d64b086b879ae5668003caca0088760662823736  frankl-height-eight-high-pair-twelve-labels-lean429-source.zip
+414c7f9f8ad04d543d28295d3417b25e886e89d0e28fb7f0b857e577723accef  frankl-wide-rank-three-remaining-p-drop-lean429-source.zip
 ```

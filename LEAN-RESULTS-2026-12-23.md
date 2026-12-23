@@ -65,11 +65,15 @@ the pinned toolchain, and verification evidence.
 | [Strict square transition for a variable-drop spiral clock](variable-drop-square-strict-transition-lean429-source.zip) | At the specified square-critical ellipse, with a positive limiting drop-to-width ratio, there are macroscopic 3+1 squares below 1/(3√3) and none above in the stated true windows. Equality is not classified. |
 | [Nonresonant convex-shell distorted spirals](nonresonant-convex-spiral-lean429-source.zip) | Specified rectangles in arbitrarily late true three-turn windows under a fixed convex-shell approximation. No differentiability assumption. |
 | [Actual spiral plateau and phase transport](actual-spiral-phase-plateau-lean429.zip) | A separate theorem for true phase windows on paths satisfying the long-plateau radii conditions, including phase backtracking. |
+| [Frankl rank-two touching obstruction](frankl-wide-rank-two-touching-obstruction-lean429-source.zip) | For the specified actual height-eight wide-host last deletion of singleton rank ≤2 with empty old R-section and the five-rigid/one-exception frame, at the large-row threshold there are at least 71 true target terminals; an old rigid terminal touching the new host raises that bound to 130. All five touching is excluded. This does not cover rank-three/nonempty hosts or solve Frankl. |
+| [Tilted thin rectangles on asymmetric open sides](peg-asymmetric-curved-rail-no-axis-lean429-source.zip) | Two actual open sides of one specified ambient deformation admit exact rectangles for every ratio in (0, 1/62], with half-diagonal >14, although their union has no nondegenerate axis-parallel rectangle. The axis exclusion does not concern the rest of the closed boundary, and this is not an arbitrary-Jordan result. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
 includes a separate paper-level discussion, the Lean declarations and checks
 identify exactly the formalized claim.
+
+| [Exact fixed-turn square classification](elliptic-fixed-turn-classification-lean429-source.zip) | On the same explicit exact-floor elliptic clock, classifies the fixed three preceding half-turn assignments that admit actual macroscopic squares on all late stages. Ordered and unordered assignments have separate exact criteria. This neither allows the indices to vary with stage nor concerns arbitrary Jordan curves. |
 
 ## Release checksums (SHA-256)
 
@@ -132,4 +136,7 @@ d19197b167853d9ee39a913a645168b1962d42a40682ec2180f7105b75381d21  frankl-height-
 0a9e35dcaf5d34b3cfb2cdd2acf4d5351714e2a3c1691464c275d537b608d445  frankl-wide-rank-two-empty-host-lean429-source.zip
 e7b17e8f43fa8108d93445421f60a963a5f672951c37524fcdd107d72544b722  elliptic-fixed-turn-negative-lean429-source.zip
 87bd30b6fa3837590b18030f2967ed1b6d19998af172bd5906f4ac9b99d5233c  peg-common-waist-shear-lean429-source.zip
+05893714b1d639e0922f8891f263851b02cb9fc1ed0327116f3e1f1945667da9  frankl-wide-rank-two-touching-obstruction-lean429-source.zip
+2c6409e868076e2a9f6b1b2448da37f723c51cf799d87af7f55a947488903af4  peg-asymmetric-curved-rail-no-axis-lean429-source.zip
+aadafc5a02cbc63fd8ee417d097d845884d248a4c37fd015ef6c95a178e51923  elliptic-fixed-turn-classification-lean429-source.zip
 ```

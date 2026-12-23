@@ -24,6 +24,7 @@ the pinned toolchain, and verification evidence.
 | [Exact finite-ramp cutoff for every fixed ratio k ≥ 1](ellipse-all-ratios-dynamic-cutoff-lean429-source.zip) | Completes the classification on the same fixed spiral and marked 3+1 itinerary, including equality; the eligible static corner is on the segment [1/100,1]. For a square the threshold is about 0.33320007, not 1/3. No claim about arbitrary curves or other itineraries. |
 | [An explicit folded-drop Jordan curve: all ratios and an action obstruction](folded-drop-jordan-all-ratios-action-lean429-source.zip) | True Jordan embedding; each prescribed sufficiently late three-turn window on its original arm has rectangles of every positive aspect ratio. Real action on late blocks precludes a finite endpoint primitive. The inference using Asano–Ike is a separate written argument, not part of the Lean formalization. |
 | [All ratios in one explicit folded normal-copy window](normal-copy-folded-window-lean429-source.zip) | A simple non-centrally symmetric arc has every positive short-to-long ratio in the same true three-turn window, with actual angular backtracking and non-Lipschitz radial data on one specified opposite passage. Not a closed-Jordan or every-tail claim. |
+| [Exact local 1/2-Hölder threshold on the three-passage normal copy](normal-copy-exact-half-holder-lean429-source.zip) | On each of the same explicit arc's three left-axis passages there is a true pairwise 1/2-Hölder radial selection on a small cap. No true selection can satisfy an anchored exponent larger than 1/2 there, even with closed-window points allowed. Not a statement about other arcs or every tail. |
 | [Nonresonant convex-shell distorted spirals](nonresonant-convex-spiral-lean429-source.zip) | Specified rectangles in arbitrarily late true three-turn windows under a fixed convex-shell approximation. No differentiability assumption. |
 | [Actual spiral plateau and phase transport](actual-spiral-phase-plateau-lean429.zip) | A separate theorem for true phase windows on paths satisfying the long-plateau radii conditions, including phase backtracking. |
 
@@ -54,4 +55,5 @@ c025747969c55620b86bc726b6f95763fa11dd0ef463c8496b3aa35f1440016c  covering-numbe
 e3b7609eb970935c1412a7611a8f44230fe6dfaf110b2ca6bf3cb3bc79c3b934  ellipse-all-ratios-dynamic-cutoff-lean429-source.zip
 7f1965fb92407e0acc2033c25f5a8dd21aef0ea674aa5ebf0612acbb6dbec05f  frankl-height8-terminal-twins-finite-bound-lean429-source.zip
 73e81381d03c79437f4411f0d9b7843b5e4796af170c647c75eacdc698dd6f45  frankl-fifteen-actual-merged-pencil-lean429-source.zip
+b952e5b4835f500671de104dba2a5a48ba30da086c100e152834271b2871f4f0  normal-copy-exact-half-holder-lean429-source.zip
 ```

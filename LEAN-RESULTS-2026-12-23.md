@@ -123,6 +123,8 @@ the pinned toolchain, and verification evidence.
 | [Frankl: three-full, three-near, all fifth counts](frankl-sixteen-three-full-three-near-all-grades-lean429-source.zip) | Excludes this true sixteen-point profile at every reciprocity count under the same conditions. The model itself supplies the needed bound on fifth-degree columns. |
 | [Frankl: six-full, one-near, no fifth](frankl-sixteen-six-one-all-reciprocity-lean429-increment.zip) | Excludes this true sixteen-point profile at every reciprocity count. Reproducible incremental source on the twenty-one-pair archive specified below, not a standalone project. |
 | [Frankl: original seven-exterior two-gap row bound](frankl-seven-exterior-nonempty-two-gap-row-bound-lean429-source.zip) | At most 2,803,947,120 original rows for a true half-frequency row with at least two interior terminals, exactly seven exterior terminals, Cap 7, five rigid closures, one nonempty section and the other gap exactly two. Covers both first- and second-wide exits. Does not assume central rank or a first-wide exit. Does not cover arbitrary height eight. |
+| [Frankl: at least twenty-two reciprocal covering pairs at sixteen points](frankl-sixteen-twenty-two-reciprocal-cover-pairs-lean429-source.zip) | In the genuine sixteen-point model with exactly eight terminals, deletion Twins and all pair-closure ranks at most four, at least twenty-two reciprocal covering pairs are necessary. At this bound only three specified actual profiles remain. This is not a full sixteen-point exclusion. |
+| [Rectangular peg: a matched C⁰-stable band of exact thin rectangles](peg-matched-c0-thin-band-lean429-source.zip) | Gives a thin-ratio band in two fixed true open cap cuts under stated pointwise matched perturbation and quadratic-envelope conditions. On the explicit saddle specimen, all positive ratios from √(50000δ) to 1/20 persist for coordinate error δ ≤ 1/20,000,000. No unmarked Hausdorff stability or arbitrary Jordan claim. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -248,4 +250,6 @@ d4c52b1fb6bef3dd94fa4f66dd05062530c3d7ab153522b48c254dbf1bb6a0a1  elliptic-subcr
 2c6b776609a6366b512a6fe56ffe19bd8cc9d5e15ad95056434bdd87e20b5df4  frankl-sixteen-three-full-three-near-all-grades-lean429-source.zip
 ab5e7bd3c629d36fcaabaeeff3072d446aeb256419ac7f8ef937723f216b02a2  frankl-sixteen-six-one-all-reciprocity-lean429-increment.zip
 713361288823906292303351eb57892cbc3f4faaf2baf0d42e534d056b55f70b  frankl-seven-exterior-nonempty-two-gap-row-bound-lean429-source.zip
+c01423a20337e2f9af45b587d039bda09c96e4b0c83af329b148f0ecaba9160b  frankl-sixteen-twenty-two-reciprocal-cover-pairs-lean429-source.zip
+d42fc1c2ce66e2a3ee9eb9a989c85b865f5ce230c3165a929025d8f9b5285668  peg-matched-c0-thin-band-lean429-source.zip
 ```

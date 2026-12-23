@@ -79,6 +79,8 @@ the pinned toolchain, and verification evidence.
 | [Two remaining helper profiles at sixteen reciprocal pairs](frankl-sixteen-cover-two-frontier-profiles-lean429-source.zip) | Under the same true sixteen-point Frankl hypotheses and exactly sixteen reciprocal pairs, only helper profiles (5 full, 1 near, 0 fifth) or (6 full, 0 near, 0 fifth) remain. Neither profile is excluded here. |
 | [Four real rank-six extensions from twelve labels](frankl-height-eight-high-pair-twelve-labels-lean429-source.zip) | Under Cap 7, exactly eight actual terminals and at least twelve ground labels, an arbitrary actual pair with closure rank at least five has at least four distinct actual rank-six upper rows, without Twins. Strengthens the earlier thirteen-label cutoff; does not rule out high pairs. |
 | [A further true lossless deletion after rank-three host stabilization](frankl-wide-rank-three-remaining-p-drop-lean429-source.zip) | For the specified original seven-exterior Cap 7 model, exact-gap-two remaining exceptional terminal, actual nonempty first deletion to a wide host, and more than 8,661,120 rows, the stabilized batch still has a wide host and the remaining exceptional terminal has no Twin and can be deleted losslessly. Does not impose a nonempty section on that terminal or claim a second host. |
+| [Uniform classification for moving elliptic half-turns](elliptic-moving-turn-classification-lean429-source.zip) | On the same explicit exact-floor clock, one late cutoff is uniform over all admissible stage-dependent half-turn triples. Good orders give actual edge ≥S_n, while bad orders exclude edge ≥dS_n uniformly for each fixed d>0. Includes ordered, unordered, and per-sequence frequent/eventual classifications. Not an arbitrary Jordan theorem. |
+| [Exact thin rectangles from four tilted trace supports](peg-four-tilted-trace-supports-lean429-source.zip) | Four selected actual single-fiber support heights and geometric width/gap hypotheses suffice for the stated thin ratios on the two true arcs. The clear-column global endpoint uses explicit nonzero winding and certified traversing traces; the local endpoint instead assumes actual crossings. Neither needs full bands of single fibers, and neither resolves arbitrary Jordan curves. |
 
 The **general Frankl conjecture**, the full height-eight case, and the
 **general rectangular peg problem** are not claimed solved. Where an archive
@@ -160,4 +162,6 @@ c4c442e9d1907860a7399ad34ff38940ab7f8c2ce167ff7a7c2656e9f23efca4  elliptic-movin
 9155f9cc1a25a1eb81af3e3885eeb3e4f48f9a6ffe3418719c2bca55506c0a1a  frankl-sixteen-cover-two-frontier-profiles-lean429-source.zip
 adae09d4fe9c9ae153f8c6d8d64b086b879ae5668003caca0088760662823736  frankl-height-eight-high-pair-twelve-labels-lean429-source.zip
 414c7f9f8ad04d543d28295d3417b25e886e89d0e28fb7f0b857e577723accef  frankl-wide-rank-three-remaining-p-drop-lean429-source.zip
+9a66d46d59b82ce48b4bbcefc301af0d1240fd02799f1184d5e3ead65554218c  elliptic-moving-turn-classification-lean429-source.zip
+25544a9b34d6996dd9261676fecf141b8bf3cd973992e1db25edc7f3d885bf62  peg-four-tilted-trace-supports-lean429-source.zip
 ```
